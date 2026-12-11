@@ -1,0 +1,6 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv",
+  "jupyter.kernels.excludePythonEnvironments": [
+    "/bin/python3"
+  ]
+}
